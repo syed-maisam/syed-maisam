@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+Senior technical student at Toronto Metropolitan University, studying Electrical Engineering with a Computer Science (Robotics and Embedded Systems) minor 🦾. Aspiring engineer with hands-on experience in circuit design, programming, and team projects. My academic/personal projects show leadership and interdisciplinary teamwork in international contests, helping to achieve top-tier ranks, demonstrating my proficiency in Automation, Full-stack, and DevOps. 🔌
+My teamwork abilities are exemplified by real-world engineering positions as a Dean's List recipient with shown technical proficiency in asset/project management from my co-op work at Alectra Energy Solutions Inc. (Alectra Utilities)⚡️, where I focused on protection studies, SCADA automation, data analytics, and load-flow analysis through competence in a wide range of technological fields such as PLC/PCB design, Verilog, MATLAB/Simulink, AutoCAD, Python, and C++. 🕹️
+This expertise encompasses a wide range of programming languages and technologies, as I have made significant contributions to the Toronto Metropolitan Formula Racing Team 🏎️, Toronto MetRobotics 🤖, and the Metropolitan Hyperloop Team 🚀 through advancements in vehicle control, power systems, industrial-grade engineering solutions, data analytics, and signal processing. 🎮
+
+• Languages: C, Assembly, C++, SystemC, Java, VHDL, Verilog, SystemVerilog, HTML 5, CSS 3, Perl, pyPI, JavaScript, Swift, MySQL, SQL, NoSQL, Python3, C# 14.0, Rust, Ruby, PHP, Bash, Terminal, SAS 9.4, R, Go, TypeScript, Scala, JUnit 5, ECMAScript (ES), JQuery, Kotlin 2.2.21, YAML, OpenCL, LaTeX, Excel.
+
+• Technology: NI Multisim, Quartus II, MATLAB, LabVIEW, Terminal, Simulink, Qiskit, AutoCAD, FEA, KiCAD, 3DX, SolidWorks, ANSYS, CUDA, Abaqus, CYME 9.4 Rev 03, Alteryx Designer 2021.4x64, SQLDeveloper22, NetWorks Explorer 2.18.0 - HEXAGON (Safety and Infrastructure), Docker, Citrix Workspace, EMA3D, Copperleaf - C55, AlectraGPT, Gitlab, Keil uVision5, Power BI, Festo, LabVolt, OSI — TCP/IP Model.
+
+• Hardware: Power Utilities, 3D Printing, Soldering, Welding, Molding, Clamps, Drills, Saw, Converters, CFD, Compressors, Oscilloscope, CPU Architecture, ALU, CPLD, FPGA, Adders, Encoders/Decoders, GPU, MAC, Multiplexers, Registers, Counters, Latches, Memory, Clocks, HCS12 Serial Monitor, EMC, Arduino, Raspberry Pi, LPC1768-ARM Cortex-M3, Servers/Ports, Linux, Unix, Embedded Systems, System-on-Chip (SoC).
+
 <!--
 **syed-maisam/syed-maisam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
